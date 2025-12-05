@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  background: #1a1a1a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+canvas {
+  background: #0f2d47;
+  border: 2px solid white;
+}
+
+#resetBtn {
+  margin-top: 15px;
+  padding: 10px 25px;
+  background: #ef233c;
+  color: white;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+#resetBtn:hover {
+  background: #d90429;
+}
